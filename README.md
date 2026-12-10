@@ -10,7 +10,7 @@ Trends by state:
 Illinois: Change 500 (4.35%)
 California: Change 300 (3.37%)
 New York: Change 200 (2.63%).
-*** Ukrainian prototype version.
+*** Ukrainian version.
 # -*- coding: utf-8 -*-
 import pandas as pd
 import matplotlib.pyplot as plt
